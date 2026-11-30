@@ -1,0 +1,1 @@
+# LexiBridge modular Django apps
